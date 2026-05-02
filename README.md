@@ -1,7 +1,4 @@
 Segue um README direto ao ponto, pronto pra colar no seu repositório:
-
----
-
 # 🔐 Bat Pass App
 
 Gerador de senhas simples e eficiente desenvolvido em React Native com Expo durante o curso da DIO.
@@ -105,7 +102,3 @@ Este projeto está sob a licença MIT.
 
 Desenvolvido por **Luan Santos Sampaio**
 📧 [luan.stsampaio@gmail.com](mailto:luan.stsampaio@gmail.com)
-
----
-
-Se quiser deixar esse README mais “nível empresa” (com badges, GIF, deploy, etc.), posso te montar uma versão mais profissional ainda.

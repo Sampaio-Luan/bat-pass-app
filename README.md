@@ -1,4 +1,3 @@
-Segue um README direto ao ponto, pronto pra colar no seu repositório:
 # 🔐 Bat Pass App
 
 Gerador de senhas simples e eficiente desenvolvido em React Native com Expo durante o curso da DIO.
